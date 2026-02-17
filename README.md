@@ -91,7 +91,7 @@ Tous les éléments sont adaptatifs :
 
 ```bash
 # 1. Cloner le projet
-git clone <url-du-projet>
+git clone https://github.com/gedeon2306/todoReact.git
 cd todoReact
 
 # 2. Installer les dépendances
